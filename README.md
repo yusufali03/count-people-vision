@@ -1,20 +1,35 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+## Frontend (React + TypeScript)
+### Overview
 
-# Run and deploy your AI Studio app
+This is a React + TypeScript frontend for the People Counting API.
+It allows users to:
 
-This contains everything you need to run your app locally.
+Upload a video
+Send it to the backend for processing
+View the detected people count
+Watch the annotated output video
 
-View your app in AI Studio: https://ai.studio/apps/bb42e934-e5c4-4aec-aa01-e583f392b5e7
+### Installation
+1. Navigate to frontend directory
 
-## Run Locally
+2. Install dependencies
 
-**Prerequisites:**  Node.js
+```bash
+npm install
+```
 
+### Run the frontend
+```bash
+npm run dev
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Open in browser
+```bash
+http://localhost:3000
+```
+
+### Tech Stack
+React
+TypeScript
+Vite (or your setup)
+Fetch API

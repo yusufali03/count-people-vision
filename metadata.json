@@ -1,0 +1,5 @@
+{
+  "name": "AI People Counter",
+  "description": "Upload a video to count people using computer vision and view annotated results.",
+  "requestFramePermissions": []
+}
